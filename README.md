@@ -22,7 +22,7 @@ Walle（瓦力）：Android Signature V2 Scheme签名下的新一代渠道包打
 ```groovy
 buildscript {
     dependencies {
-        classpath 'io.github.flyjingfish:walle-plugin:1.0.0'
+        classpath 'io.github.flyjingfish:channel-plugin:1.0.0'
     }
 }
 ```
@@ -33,7 +33,7 @@ buildscript {
 apply plugin: 'walle'
 
 dependencies {
-    compile 'io.github.flyjingfish:walle-library:1.0.0'
+    compile 'io.github.flyjingfish:channel-library:1.0.0'
 }
 ```
 

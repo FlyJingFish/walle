@@ -148,11 +148,11 @@ task aaBumpVersion2() {
 def updateREADME(readme,oldVersionName,newVersionName) {
     File configFile = new File(readme)
     String exportText = configFile.text
-    String text = exportText.replace("io.github.flyjingfish:walle-plugin:"+oldVersionName,"io.github.flyjingfish:walle-plugin:"+newVersionName)
-    text = text.replace("io.github.flyjingfish:walle-cli:"+oldVersionName,"io.github.flyjingfish:walle-cli:"+newVersionName)
-    text = text.replace("io.github.flyjingfish:walle-payload-writer:"+oldVersionName,"io.github.flyjingfish:walle-payload-writer:"+newVersionName)
-    text = text.replace("io.github.flyjingfish:walle-payload-reader:"+oldVersionName,"io.github.flyjingfish:walle-payload-reader:"+newVersionName)
-    text = text.replace("io.github.flyjingfish:walle-library:"+oldVersionName,"io.github.flyjingfish:walle-library:"+newVersionName)
+    String text = exportText.replace("io.github.flyjingfish:channel-plugin:"+oldVersionName,"io.github.flyjingfish:channel-plugin:"+newVersionName)
+    text = text.replace("io.github.flyjingfish:channel-cli:"+oldVersionName,"io.github.flyjingfish:channel-cli:"+newVersionName)
+    text = text.replace("io.github.flyjingfish:channel-payload-writer:"+oldVersionName,"io.github.flyjingfish:channel-payload-writer:"+newVersionName)
+    text = text.replace("io.github.flyjingfish:channel-payload-reader:"+oldVersionName,"io.github.flyjingfish:channel-payload-reader:"+newVersionName)
+    text = text.replace("io.github.flyjingfish:channel-library:"+oldVersionName,"io.github.flyjingfish:channel-library:"+newVersionName)
     configFile.write(text)
 }
 

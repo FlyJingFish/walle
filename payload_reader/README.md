@@ -2,7 +2,7 @@
 
 ```groovy
 dependencies {
-    compile 'io.github.flyjingfish:walle-payload-reader:1.0.0'
+    compile 'io.github.flyjingfish:channel-payload-reader:1.0.0'
 }
 ```
 

@@ -1,7 +1,7 @@
 import com.android.build.gradle.api.BaseVariant
 
 apply plugin: 'com.android.application'
-apply plugin: 'walle'
+apply plugin: 'channel'
 apply from: "$rootDir/gradle/android_base.gradle"
 
 buildscript {
@@ -12,7 +12,7 @@ buildscript {
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:8.2.2'
-        classpath "io.github.flyjingfish:walle-plugin:latest.integration"
+        classpath "io.github.flyjingfish:channel-plugin:latest.integration"
     }
 }
 
