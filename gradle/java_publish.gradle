@@ -4,6 +4,19 @@ apply plugin: "com.vanniktech.maven.publish"
 
 def appVersionName = getAppVersionName()
 
+publishing {
+    repositories {
+        maven {
+            name = "Kxch"
+            url = "http://nexus1.kxch.site:8081/repository/maven-releases/"
+            allowInsecureProtocol = true
+            credentials {
+                username = "upload"
+                password = "4SXSHgan*l5BZuw0"
+            }
+        }
+    }
+}
 mavenPublishing {
     coordinates(PROJ_GROUP, PROJ_NAME, appVersionName)
 
